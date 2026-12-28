@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Транспортная компания
+Comment=Защищённый учёт транспортных маршрутов
+Exec="@CMAKE_INSTALL_FULL_BINDIR@/transport"
+Icon=transport-prototype
+Terminal=false
+Categories=Office;
